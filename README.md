@@ -4,7 +4,7 @@ A single-page marketing website for **Nexalytics DTX** ("Think Digital"), a Sing
 
 ## Overview
 
-This project is a responsive, modern single-page website built with vanilla HTML, CSS, and JavaScript — no frameworks or build tools required. It serves as the client-facing landing page and technology showcase for Nexalytics DTX.
+This project is a responsive, modern single-page website built with vanilla HTML, CSS, and JavaScript — no frameworks or build tools required. It serves as the client-facing landing page and technology showcase for Nexalytics DTX
 
 ## Sections
 
